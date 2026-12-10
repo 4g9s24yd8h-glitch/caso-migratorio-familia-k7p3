@@ -34,15 +34,8 @@
       --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "SF Pro Text", sans-serif;
     }
 
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      -webkit-text-size-adjust: 100%;
-      background: var(--bg-paper);
-    }
-
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; background: var(--bg-paper); }
     body {
       margin: 0;
       background: var(--bg-paper);
@@ -54,7 +47,6 @@
       overscroll-behavior-y: none;
       -webkit-font-smoothing: antialiased;
     }
-
     button {
       font-family: inherit;
       cursor: pointer;
@@ -64,10 +56,7 @@
       -webkit-tap-highlight-color: transparent;
       touch-action: manipulation;
     }
-
-    .num {
-      font-variant-numeric: tabular-nums;
-    }
+    .num { font-variant-numeric: tabular-nums; }
 
     /* Sticky Header */
     .site-header {
@@ -79,7 +68,6 @@
       -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-hairline);
     }
-
     .header-inner {
       max-width: 540px;
       margin: 0 auto;
@@ -89,7 +77,6 @@
       justify-content: space-between;
       gap: 10px;
     }
-
     .brand-eyebrow {
       font-size: 11px;
       font-weight: 600;
@@ -99,7 +86,6 @@
       line-height: 1.25;
       min-width: 0;
     }
-
     .lang-switch {
       display: inline-flex;
       align-items: center;
@@ -109,7 +95,6 @@
       padding: 2px;
       flex-shrink: 0;
     }
-
     .lang-btn {
       min-height: 44px;
       padding: 0 14px;
@@ -122,7 +107,6 @@
       align-items: center;
       justify-content: center;
     }
-
     .lang-btn[aria-pressed="true"] {
       background: var(--bg-surface);
       color: var(--ink-primary);
@@ -138,7 +122,6 @@
       flex-direction: column;
       gap: 14px;
     }
-
     .card {
       background: var(--bg-surface);
       border: 1px solid var(--border-hairline);
@@ -146,7 +129,6 @@
       padding: 18px;
       box-shadow: 0 1px 2px rgba(20, 22, 25, 0.03);
     }
-
     .card-kicker {
       font-size: 11px;
       font-weight: 700;
@@ -155,11 +137,7 @@
       color: var(--ink-muted);
       margin-bottom: 6px;
     }
-
-    h1, h2, h3 {
-      margin: 0;
-    }
-
+    h1, h2, h3 { margin: 0; }
     .hero-title {
       font-family: var(--font-serif);
       font-size: 25px;
@@ -168,7 +146,6 @@
       letter-spacing: -0.01em;
       margin-bottom: 8px;
     }
-
     .section-title {
       font-family: var(--font-serif);
       font-size: 20px;
@@ -176,12 +153,7 @@
       line-height: 1.24;
       margin-bottom: 6px;
     }
-
-    .muted {
-      color: var(--ink-muted);
-      font-size: 14px;
-      margin: 0;
-    }
+    .muted { color: var(--ink-muted); font-size: 14px; margin: 0; }
 
     .pill {
       display: inline-flex;
@@ -194,476 +166,210 @@
       line-height: 1.2;
       margin-bottom: 10px;
     }
-
-    .pill-emerald {
-      background: var(--emerald-tint);
-      color: var(--emerald);
-      border: 1px solid var(--emerald-border);
-    }
-
-    .pill-amber {
-      background: var(--amber-tint);
-      color: var(--amber);
-      border: 1px solid var(--amber-border);
-    }
-
-    .pill-terracotta {
-      background: var(--terracotta-tint);
-      color: var(--terracotta);
-      border: 1px solid var(--terracotta-border);
-    }
-
-    .pill-slate {
-      background: var(--slate-tint);
-      color: var(--slate);
-      border: 1px solid var(--slate-border);
-    }
-
-    .dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-      background: currentColor;
-      flex-shrink: 0;
-    }
+    .pill-emerald { background: var(--emerald-tint); color: var(--emerald); border: 1px solid var(--emerald-border); }
+    .pill-amber { background: var(--amber-tint); color: var(--amber); border: 1px solid var(--amber-border); }
+    .pill-terracotta { background: var(--terracotta-tint); color: var(--terracotta); border: 1px solid var(--terracotta-border); }
+    .pill-slate { background: var(--slate-tint); color: var(--slate); border: 1px solid var(--slate-border); }
+    .dot { width: 7px; height: 7px; border-radius: 50%; background: currentColor; flex-shrink: 0; }
 
     /* KPI Strip */
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 8px;
-      margin-top: 14px;
-    }
-
-    .kpi-box {
-      background: var(--bg-paper);
-      border: 1px solid var(--border-hairline);
-      border-radius: 13px;
-      padding: 11px 10px;
-      min-width: 0;
-    }
-
-    .kpi-label {
-      font-size: 11px;
-      color: var(--ink-muted);
-      font-weight: 500;
-      line-height: 1.25;
-      margin-bottom: 4px;
-    }
-
-    .kpi-val {
-      font-size: clamp(13px, 3.5vw, 16px);
-      font-weight: 700;
-      line-height: 1.18;
-      color: var(--ink-primary);
-    }
-
+    .kpi-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; margin-top: 14px; }
+    .kpi-box { background: var(--bg-paper); border: 1px solid var(--border-hairline); border-radius: 13px; padding: 11px 10px; min-width: 0; }
+    .kpi-label { font-size: 11px; color: var(--ink-muted); font-weight: 500; line-height: 1.25; margin-bottom: 4px; }
+    .kpi-val { font-size: clamp(13px, 3.5vw, 16px); font-weight: 700; line-height: 1.18; color: var(--ink-primary); }
     .kpi-val.emerald { color: var(--emerald); }
     .kpi-val.amber { color: var(--amber); }
     .kpi-val.terracotta { color: var(--terracotta); }
+    .kpi-sub { font-size: 11px; color: var(--ink-muted); margin-top: 3px; line-height: 1.25; }
 
-    .kpi-sub {
-      font-size: 11px;
+    /* Encrypted Private Reference Vault */
+    .vault-card {
+      border: 1px solid var(--slate-border);
+      background: linear-gradient(180deg, #FFFFFF 0%, #F7FAFC 100%);
+    }
+    .vault-form {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+      flex-wrap: wrap;
+    }
+    .vault-input {
+      flex: 1 1 180px;
+      min-height: 44px;
+      padding: 10px 12px;
+      border-radius: 11px;
+      border: 1px solid var(--border-strong);
+      background: #FFFFFF;
+      font-family: var(--font-sans);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--ink-primary);
+    }
+    .vault-btn {
+      min-height: 44px;
+      padding: 0 16px;
+      border-radius: 11px;
+      background: var(--emerald);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .vault-err {
+      color: var(--terracotta);
+      font-size: 12.5px;
+      font-weight: 600;
+      margin-top: 8px;
+      display: none;
+    }
+    .vault-sec {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-hairline);
+    }
+    .vault-sec-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--slate);
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .vault-rows { display: flex; flex-direction: column; gap: 8px; }
+    .vault-row {
+      background: #FFFFFF;
+      border: 1px solid var(--border-hairline);
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .vault-row-main { min-width: 0; flex: 1; }
+    .vault-k { font-size: 11.5px; color: var(--ink-muted); font-weight: 600; }
+    .vault-v {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink-primary);
+      word-break: break-word;
+      margin-top: 2px;
+      line-height: 1.3;
+    }
+    .vault-sub {
+      font-size: 12px;
       color: var(--ink-muted);
       margin-top: 3px;
-      line-height: 1.25;
+      line-height: 1.38;
+      word-break: break-word;
+    }
+    .copy-btn {
+      min-height: 34px;
+      padding: 0 10px;
+      border-radius: 8px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-hairline);
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--ink-primary);
+      flex-shrink: 0;
+    }
+    .vault-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 9px;
+    }
+    .vault-link {
+      display: inline-flex;
+      align-items: center;
+      padding: 7px 11px;
+      border-radius: 999px;
+      background: var(--slate-tint);
+      border: 1px solid var(--slate-border);
+      color: var(--slate);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
     }
 
     /* Progress Bar + Tracker */
-    .progress-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 8px;
-      margin-bottom: 8px;
-    }
-
-    .progress-track {
-      height: 10px;
-      background: var(--bg-subtle);
-      border-radius: 999px;
-      overflow: hidden;
-      margin-bottom: 14px;
-      display: flex;
-      gap: 2px;
-      padding: 1px;
-    }
-
-    .prog-seg {
-      flex: 1;
-      border-radius: 999px;
-      background: rgba(20, 22, 25, 0.08);
-    }
-
+    .progress-header { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 8px; }
+    .progress-track { height: 10px; background: var(--bg-subtle); border-radius: 999px; overflow: hidden; margin-bottom: 14px; display: flex; gap: 2px; padding: 1px; }
+    .prog-seg { flex: 1; border-radius: 999px; background: rgba(20, 22, 25, 0.08); }
     .prog-seg.done { background: var(--emerald); }
     .prog-seg.next { background: var(--amber); }
 
-    .step-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .step-item {
-      display: flex;
-      gap: 11px;
-      align-items: flex-start;
-      padding: 11px 12px;
-      border-radius: 13px;
-      border: 1px solid var(--border-hairline);
-      background: var(--bg-paper);
-    }
-
-    .step-item.done {
-      background: var(--emerald-tint);
-      border-color: var(--emerald-border);
-    }
-
-    .step-item.next {
-      background: var(--amber-tint);
-      border-color: var(--amber-border);
-    }
-
-    .step-icon {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 12px;
-      font-weight: 700;
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-
+    .step-list { display: flex; flex-direction: column; gap: 10px; }
+    .step-item { display: flex; gap: 11px; align-items: flex-start; padding: 11px 12px; border-radius: 13px; border: 1px solid var(--border-hairline); background: var(--bg-paper); }
+    .step-item.done { background: var(--emerald-tint); border-color: var(--emerald-border); }
+    .step-item.next { background: var(--amber-tint); border-color: var(--amber-border); }
+    .step-icon { width: 24px; height: 24px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700; flex-shrink: 0; margin-top: 1px; }
     .step-item.done .step-icon { background: var(--emerald); color: #fff; }
     .step-item.next .step-icon { background: var(--amber); color: #fff; }
-    .step-item.pending .step-icon {
-      background: var(--bg-subtle);
-      color: var(--ink-muted);
-      border: 1px solid var(--border-strong);
-    }
-
-    .step-date {
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--ink-muted);
-      margin-bottom: 2px;
-    }
-
-    .step-title {
-      font-size: 14.5px;
-      font-weight: 600;
-      color: var(--ink-primary);
-      line-height: 1.3;
-      margin-bottom: 3px;
-    }
-
-    .step-desc {
-      font-size: 13px;
-      color: var(--ink-muted);
-      line-height: 1.44;
-    }
+    .step-item.pending .step-icon { background: var(--bg-subtle); color: var(--ink-muted); border: 1px solid var(--border-strong); }
+    .step-date { font-size: 11px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: var(--ink-muted); margin-bottom: 2px; }
+    .step-title { font-size: 14.5px; font-weight: 600; color: var(--ink-primary); line-height: 1.3; margin-bottom: 3px; }
+    .step-desc { font-size: 13px; color: var(--ink-muted); line-height: 1.44; }
 
     /* SVG Charts */
-    .chart-wrap {
-      margin-top: 12px;
-      background: var(--bg-paper);
-      border: 1px solid var(--border-hairline);
-      border-radius: 14px;
-      padding: 12px 10px;
-    }
+    .chart-wrap { margin-top: 12px; background: var(--bg-paper); border: 1px solid var(--border-hairline); border-radius: 14px; padding: 12px 10px; }
+    .chart-wrap svg { display: block; width: 100%; height: auto; }
 
-    .chart-wrap svg {
-      display: block;
-      width: 100%;
-      height: auto;
-    }
+    /* Callouts & Quote */
+    .callout { margin-top: 12px; padding: 12px 13px; border-radius: 12px; font-size: 13.5px; line-height: 1.48; }
+    .callout-emerald { background: var(--emerald-tint); border: 1px solid var(--emerald-border); color: #094E3A; }
+    .callout-amber { background: var(--amber-tint); border: 1px solid var(--amber-border); color: #7C4507; }
+    .callout-terracotta { background: var(--terracotta-tint); border: 1px solid var(--terracotta-border); color: #7E261C; }
+    .callout-slate { background: var(--slate-tint); border: 1px solid var(--slate-border); color: #13384E; }
+    .quote-box { margin-top: 12px; padding: 12px 13px; border-radius: 12px; background: var(--bg-paper); border: 1px solid var(--border-strong); border-left: 4px solid var(--amber); font-size: 13px; color: var(--ink-primary); line-height: 1.48; }
+    .quote-head { font-size: 12px; font-weight: 700; color: var(--amber); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 5px; }
 
-    /* Callouts */
-    .callout {
-      margin-top: 12px;
-      padding: 12px 13px;
-      border-radius: 12px;
-      font-size: 13.5px;
-      line-height: 1.48;
-    }
-
-    .callout-emerald {
-      background: var(--emerald-tint);
-      border: 1px solid var(--emerald-border);
-      color: #094E3A;
-    }
-
-    .callout-amber {
-      background: var(--amber-tint);
-      border: 1px solid var(--amber-border);
-      color: #7C4507;
-    }
-
-    .callout-terracotta {
-      background: var(--terracotta-tint);
-      border: 1px solid var(--terracotta-border);
-      color: #7E261C;
-    }
-
-    .callout-slate {
-      background: var(--slate-tint);
-      border: 1px solid var(--slate-border);
-      color: #13384E;
-    }
-
-    /* Verbatim Quote Box */
-    .quote-box {
-      margin-top: 12px;
-      padding: 12px 13px;
-      border-radius: 12px;
-      background: var(--bg-paper);
-      border: 1px solid var(--border-strong);
-      border-left: 4px solid var(--amber);
-      font-size: 13px;
-      color: var(--ink-primary);
-      line-height: 1.48;
-    }
-
-    .quote-head {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--amber);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-      margin-bottom: 5px;
-    }
-
-    /* Pathway Comparison Cards */
-    .path-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-      margin-top: 12px;
-    }
-
-    .path-card {
-      border-radius: 14px;
-      padding: 13px 14px;
-      border: 1px solid var(--border-hairline);
-      background: var(--bg-paper);
-    }
-
-    .path-card.best {
-      background: var(--emerald-tint);
-      border-color: var(--emerald-border);
-    }
-
-    .path-card.backup {
-      background: var(--slate-tint);
-      border-color: var(--slate-border);
-    }
-
-    .path-card.notlaw {
-      background: var(--terracotta-tint);
-      border-color: var(--terracotta-border);
-    }
-
-    .path-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 6px;
-    }
-
-    .path-name {
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--ink-primary);
-    }
-
-    .path-tag {
-      font-size: 11px;
-      font-weight: 700;
-      padding: 3px 9px;
-      border-radius: 999px;
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
+    /* Pathway Cards */
+    .path-list { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+    .path-card { border-radius: 14px; padding: 13px 14px; border: 1px solid var(--border-hairline); background: var(--bg-paper); }
+    .path-card.best { background: var(--emerald-tint); border-color: var(--emerald-border); }
+    .path-card.backup { background: var(--slate-tint); border-color: var(--slate-border); }
+    .path-card.risk { background: var(--amber-tint); border-color: var(--amber-border); }
+    .path-card.notlaw { background: var(--terracotta-tint); border-color: var(--terracotta-border); }
+    .path-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px; }
+    .path-name { font-size: 14.5px; font-weight: 700; color: var(--ink-primary); }
+    .path-tag { font-size: 11px; font-weight: 700; padding: 3px 9px; border-radius: 999px; text-transform: uppercase; letter-spacing: 0.04em; }
     .tag-emerald { background: var(--emerald); color: #fff; }
     .tag-slate { background: var(--slate); color: #fff; }
+    .tag-amber { background: var(--amber); color: #fff; }
     .tag-terracotta { background: var(--terracotta); color: #fff; }
+    .path-body { font-size: 13.5px; color: var(--ink-primary); line-height: 1.46; margin: 0; }
+    .spec-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 10px; }
+    .spec-cell { background: rgba(255, 255, 255, 0.78); border: 1px solid var(--border-hairline); border-radius: 10px; padding: 9px 10px; }
+    .spec-k { font-size: 11px; color: var(--ink-muted); font-weight: 600; margin-bottom: 2px; }
+    .spec-v { font-size: 13px; font-weight: 700; color: var(--ink-primary); line-height: 1.25; }
 
-    .path-body {
-      font-size: 13.5px;
-      color: var(--ink-primary);
-      line-height: 1.45;
-      margin: 0;
-    }
-
-    .spec-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-      margin-top: 10px;
-    }
-
-    .spec-cell {
-      background: rgba(255, 255, 255, 0.72);
-      border: 1px solid var(--border-hairline);
-      border-radius: 10px;
-      padding: 9px 10px;
-    }
-
-    .spec-k {
-      font-size: 11px;
-      color: var(--ink-muted);
-      font-weight: 600;
-      margin-bottom: 2px;
-    }
-
-    .spec-v {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--ink-primary);
-      line-height: 1.25;
-    }
-
-    /* Checklist */
-    .check-list {
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-      margin-top: 12px;
-    }
-
-    .check-item {
-      display: flex;
-      gap: 10px;
-      align-items: flex-start;
-      padding: 11px 12px;
-      border-radius: 12px;
-      background: var(--bg-paper);
-      border: 1px solid var(--border-hairline);
-    }
-
-    .check-num {
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      background: var(--slate);
-      color: #fff;
-      font-size: 12px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-      margin-top: 1px;
-    }
-
-    .check-title {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--ink-primary);
-      margin-bottom: 2px;
-      line-height: 1.3;
-    }
-
-    .check-desc {
-      font-size: 13px;
-      color: var(--ink-muted);
-      line-height: 1.42;
-    }
+    /* Action Plans & Checklist */
+    .check-list { display: flex; flex-direction: column; gap: 9px; margin-top: 12px; }
+    .check-item { display: flex; gap: 10px; align-items: flex-start; padding: 11px 12px; border-radius: 12px; background: var(--bg-paper); border: 1px solid var(--border-hairline); }
+    .check-num { width: 22px; height: 22px; border-radius: 50%; background: var(--slate); color: #fff; font-size: 12px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 1px; }
+    .plan-num { background: var(--emerald); }
+    .check-title { font-size: 14px; font-weight: 600; color: var(--ink-primary); margin-bottom: 2px; line-height: 1.3; }
+    .check-desc { font-size: 13px; color: var(--ink-muted); line-height: 1.44; }
+    .plan-meta { display: inline-block; font-size: 11px; font-weight: 700; color: var(--emerald); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 2px; }
 
     /* Update Log */
-    .log-row {
-      display: flex;
-      gap: 12px;
-      padding: 10px 12px;
-      border-radius: 12px;
-      background: var(--bg-paper);
-      border: 1px solid var(--border-hairline);
-      margin-top: 10px;
-      align-items: flex-start;
-    }
-
-    .log-date {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--emerald);
-      white-space: nowrap;
-      padding-top: 2px;
-    }
-
-    .log-text {
-      font-size: 13px;
-      color: var(--ink-primary);
-      line-height: 1.44;
-    }
+    .log-row { display: flex; gap: 12px; padding: 10px 12px; border-radius: 12px; background: var(--bg-paper); border: 1px solid var(--border-hairline); margin-top: 10px; align-items: flex-start; }
+    .log-date { font-size: 11.5px; font-weight: 700; color: var(--emerald); white-space: nowrap; padding-top: 2px; }
+    .log-text { font-size: 13px; color: var(--ink-primary); line-height: 1.44; }
 
     /* FAQ Accordion */
-    .faq-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-      margin-top: 12px;
-    }
+    .faq-list { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+    .faq-item { border: 1px solid var(--border-hairline); border-radius: 13px; background: var(--bg-paper); overflow: hidden; }
+    .faq-btn { width: 100%; min-height: 48px; padding: 12px 14px; display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; font-size: 14px; font-weight: 600; line-height: 1.35; }
+    .faq-chevron { font-size: 18px; color: var(--ink-muted); transition: transform 180ms ease; flex-shrink: 0; }
+    .faq-btn[aria-expanded="true"] .faq-chevron { transform: rotate(45deg); }
+    .faq-panel { display: none; padding: 10px 14px 13px; font-size: 13.5px; color: var(--ink-muted); line-height: 1.48; border-top: 1px solid var(--border-hairline); }
+    .faq-panel.open { display: block; }
 
-    .faq-item {
-      border: 1px solid var(--border-hairline);
-      border-radius: 13px;
-      background: var(--bg-paper);
-      overflow: hidden;
-    }
-
-    .faq-btn {
-      width: 100%;
-      min-height: 48px;
-      padding: 12px 14px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      text-align: left;
-      font-size: 14px;
-      font-weight: 600;
-      line-height: 1.35;
-    }
-
-    .faq-chevron {
-      font-size: 18px;
-      color: var(--ink-muted);
-      transition: transform 180ms ease;
-      flex-shrink: 0;
-    }
-
-    .faq-btn[aria-expanded="true"] .faq-chevron {
-      transform: rotate(45deg);
-    }
-
-    .faq-panel {
-      display: none;
-      padding: 10px 14px 13px;
-      font-size: 13.5px;
-      color: var(--ink-muted);
-      line-height: 1.48;
-      border-top: 1px solid var(--border-hairline);
-    }
-
-    .faq-panel.open {
-      display: block;
-    }
-
-    .footer-note {
-      text-align: center;
-      font-size: 12px;
-      color: var(--ink-faint);
-      padding: 6px 8px 0;
-      line-height: 1.48;
-    }
+    .footer-note { text-align: center; font-size: 12px; color: var(--ink-faint); padding: 6px 8px 0; line-height: 1.48; }
 
     @media (max-width: 390px) {
       .kpi-box { padding: 10px 8px; }
@@ -688,7 +394,7 @@
     <section class="card">
       <div class="pill pill-amber"><span class="dot"></span><span id="hero-pill">USCIS verificado en vivo · 9 dic 2026</span></div>
       <h1 class="hero-title" id="hero-title">La espera del Boletín de Visas ya terminó — primero hay que pedir el expediente (FOIA)</h1>
-      <p class="muted" id="hero-sub">Ya revisamos los 5 documentos históricos y el estatus en vivo de USCIS (<span class="num">SRC-00-***-50456</span>). La petición de enero del 2000 ya está vigente, pero USCIS muestra una carta devuelta en 2009. Esta página será nuestro punto único para ir viendo cada avance.</p>
+      <p class="muted" id="hero-sub">Ya revisamos los 5 documentos históricos y el estatus en vivo de USCIS. La petición de enero del 2000 ya está vigente, pero USCIS muestra una carta devuelta en 2009. Esta página será nuestro punto único para ver avances, opciones, datos y planes.</p>
 
       <div class="kpi-grid">
         <div class="kpi-box">
@@ -709,7 +415,24 @@
       </div>
     </section>
 
-    <!-- 2. Living Progress Tracker -->
+    <!-- 2. Encrypted Private Case Reference Card -->
+    <section class="card vault-card" id="vault-section">
+      <div class="pill pill-slate" id="vault-pill"><span class="dot"></span><span id="vault-pill-txt">Expediente protegido (Cifrado AES-256)</span></div>
+      <h2 class="section-title" id="vault-title">Números de caso, nombres, direcciones y correos</h2>
+      <p class="muted" id="vault-sub">Por privacidad, todos los nombres completos, números oficiales, direcciones actuales/anteriores y correos están cifrados. Al entrar desde el botón de su correo se desbloquean solos; también pueden ingresar la clave familiar abajo.</p>
+
+      <div id="vault-locked-box">
+        <div class="vault-form">
+          <input type="text" class="vault-input" id="vault-key-input" placeholder="Clave familiar (ej. XXXX-XXXX-XXXX-XXXX)" autocomplete="off" spellcheck="false" />
+          <button type="button" class="vault-btn" id="vault-unlock-btn" onclick="unlockFromInput()">Desbloquear</button>
+        </div>
+        <div class="vault-err" id="vault-err">Clave incorrecta. Revisen el botón o clave en el correo.</div>
+      </div>
+
+      <div id="vault-unlocked-box" style="display:none;"></div>
+    </section>
+
+    <!-- 3. Living Progress Tracker -->
     <section class="card">
       <div class="card-kicker" id="prog-kicker">Dónde estamos y qué sigue</div>
       <div class="progress-header">
@@ -739,16 +462,16 @@
           <div>
             <div class="step-date" id="s2-date">Listo · 9 de diciembre</div>
             <div class="step-title" id="s2-title">Estatus en vivo revisado en USCIS</div>
-            <div class="step-desc" id="s2-desc">El portal oficial mostró el mensaje exacto del 28 de abril de 2009 (“Document Is Being Held For 180 Days”). Ya sabemos exactamente por qué no avanzó en 2011.</div>
+            <div class="step-desc" id="s2-desc">El portal oficial mostró el mensaje exacto del 28 de abril de 2009 (“Document Is Being Held For 180 Days”). Ya sabemos por qué se detuvo en 2011.</div>
           </div>
         </div>
 
         <div class="step-item next">
           <div class="step-icon" aria-hidden="true">3</div>
           <div>
-            <div class="step-date" id="s3-date">Próximo paso · Gratis</div>
+            <div class="step-date" id="s3-date">Próximo paso · Gratis ($0)</div>
             <div class="step-title" id="s3-title">Preguntar a Tía + pedir copia completa a USCIS (FOIA)</div>
-            <div class="step-desc" id="s3-desc">Antes de pagar o meter cualquier solicitud, confirmar si Tía recibió cartas después de 2011 (o del NVC) y pedir gratis el expediente oficial (FOIA) para ver qué decía esa carta de 2009.</div>
+            <div class="step-desc" id="s3-desc">Antes de pagar o meter cualquier solicitud, confirmar si Tía recibió cartas después de 2011 (o del NVC) y pedir gratis el expediente oficial (FOIA) para ver qué decía la carta de 2009.</div>
           </div>
         </div>
 
@@ -763,38 +486,33 @@
       </div>
     </section>
 
-    <!-- 3. Live USCIS Result + SVG #1 Timeline -->
+    <!-- 4. Live USCIS Result + SVG #1 Timeline -->
     <section class="card">
       <div class="card-kicker" id="uscis-kicker">Resultado oficial de USCIS hoy</div>
       <h2 class="section-title" id="uscis-title">Qué pasó entre 2000, 2009 y 2011</h2>
-      <p class="muted" id="uscis-sub">Así se ve la línea de tiempo real de la petición familiar I-130 (categoría F4: hermano/a de ciudadano estadounidense).</p>
+      <p class="muted" id="uscis-sub">Línea de tiempo real de la petición familiar I-130 (categoría F4: hermano/a de ciudadano estadounidense).</p>
 
       <div class="quote-box">
         <div class="quote-head" id="quote-head">Mensaje en vivo de USCIS · “Document Is Being Held For 180 Days”</div>
-        <div id="quote-body">El <strong>28 de abril de 2009</strong>, el correo devolvió un documento de la petición I-130 (<span class="num">SRC-00-***-50456</span>) por dirección no entregable, dando hasta el <strong>25 de octubre de 2009</strong> antes de destruir el documento físico. Además, USCIS advierte que casos antiguos pueden tener un nuevo número <strong>IOE</strong> asignado internamente.</div>
+        <div id="quote-body">El <strong>28 de abril de 2009</strong>, el correo devolvió un documento de la petición I-130 por dirección no entregable, dando hasta el <strong>25 de octubre de 2009</strong> antes de destruir el documento físico. Además, USCIS advierte que casos antiguos pueden tener un nuevo número <strong>IOE</strong> asignado internamente.</div>
       </div>
 
       <div class="chart-wrap">
         <svg viewBox="0 0 440 256" role="img" aria-labelledby="svg-tl-title">
           <title id="svg-tl-title">Línea de tiempo del caso I-130 de 2000 a 2026</title>
           <line x1="34" y1="24" x2="34" y2="230" stroke="rgba(20,22,25,0.16)" stroke-width="2.5" stroke-linecap="round"/>
-
-          <!-- 2000 -->
           <circle cx="34" cy="28" r="9" fill="#0D6E52"/>
           <text x="54" y="24" font-size="12.5" font-weight="700" fill="#0D6E52" class="num" id="tl1-y">7 ENE 2000 · PRESENTADA EN TEXAS (SRC)</text>
           <text x="54" y="42" font-size="12" fill="#141619" id="tl1-t">Recibo I-797C ($110). Fija fecha de prioridad y protege bajo 245(i).</text>
 
-          <!-- 2009 -->
           <circle cx="34" cy="92" r="9" fill="#C44536"/>
           <text x="54" y="88" font-size="12.5" font-weight="700" fill="#C44536" class="num" id="tl2-y">28 ABR 2009 · CARTA DEVUELTA POR CORREO</text>
           <text x="54" y="106" font-size="12" fill="#141619" id="tl2-t">Faltaba actualizar dirección. El sistema quedó congelado aquí.</text>
 
-          <!-- 2011 -->
           <circle cx="34" cy="156" r="9" fill="#B86B11"/>
           <text x="54" y="152" font-size="12.5" font-weight="700" fill="#B86B11" class="num" id="tl3-y">ENE–FEB 2011 · CAMBIO EN CALIFORNIA + ERROR DE AÑO</text>
           <text x="54" y="170" font-size="12" fill="#141619" id="tl3-t">California actualiza dirección; abogado escribe a Texas y pone “2009”.</text>
 
-          <!-- 2026 -->
           <circle cx="34" cy="220" r="9" fill="#1B4965"/>
           <text x="54" y="216" font-size="12.5" font-weight="700" fill="#1B4965" class="num" id="tl4-y">9 DIC 2026 · FECHA YA VIGENTE · FALTA FOIA</text>
           <text x="54" y="234" font-size="12" fill="#141619" id="tl4-t">No hay espera en Boletín. FOIA dirá si en 2009 fue aprobación o cierre.</text>
@@ -806,33 +524,28 @@
       </div>
     </section>
 
-    <!-- 4. SVG #2 Visa Bulletin Comparison -->
+    <!-- 5. SVG #2 Visa Bulletin Comparison -->
     <section class="card">
       <div class="card-kicker" id="vb-kicker">Boletín de Visas · Diciembre 2026</div>
       <h2 class="section-title" id="vb-title">¿Falta esperar turno en la fila? No — ya pasó hace años</h2>
-      <p class="muted" id="vb-sub">En la categoría F4 (hermanos de ciudadanos), la fila avanza según la fecha de recibo original. Entre más antigua la fecha, más adelante está en la fila.</p>
+      <p class="muted" id="vb-sub">En la categoría F4 (hermanos de ciudadanos), la fila avanza según la fecha de recibo original. Entre más antigua la fecha, más adelante está.</p>
 
       <div class="chart-wrap">
         <svg viewBox="0 0 440 208" role="img" aria-labelledby="svg-vb-title">
           <title id="svg-vb-title">Comparativa Boletín de Visas diciembre 2026 categoría F4</title>
           <text x="8" y="17" font-size="11.5" font-weight="700" fill="#5A606A" id="vb-hdr">FECHAS DE CORTE F4 (DICIEMBRE 2026) VS. PAPÁ</text>
-
-          <!-- Dad PD: Jan 7, 2000 (shortest wait bar = already ahead) -->
           <text x="8" y="42" font-size="12" font-weight="700" fill="#0D6E52" id="vb1-lbl">Fecha de Papá (Ya vigente)</text>
           <rect x="8" y="49" width="140" height="22" rx="7" fill="#0D6E52"/>
           <text x="156" y="65" font-size="12.5" font-weight="700" fill="#0D6E52" class="num" id="vb1-val">7 ene 2000 ✓</text>
 
-          <!-- Mexico Final Action: Apr 22, 2001 -->
           <text x="8" y="92" font-size="12" font-weight="600" fill="#141619" id="vb2-lbl">México · Decisión Final (Tabla A)</text>
           <rect x="8" y="99" width="205" height="22" rx="7" fill="#1B4965" opacity="0.88"/>
           <text x="221" y="115" font-size="12.5" font-weight="700" fill="#1B4965" class="num" id="vb2-val">22 abr 2001 (+15 meses)</text>
 
-          <!-- Mexico Filing: Apr 30, 2001 -->
           <text x="8" y="142" font-size="12" font-weight="600" fill="#141619" id="vb3-lbl">México · Para Presentar (Tabla B)</text>
           <rect x="8" y="149" width="214" height="18" rx="6" fill="#1B4965" opacity="0.55"/>
           <text x="230" y="162" font-size="12" font-weight="700" fill="#1B4965" class="num" id="vb3-val">30 abr 2001</text>
 
-          <!-- All Chargeability: Oct 22, 2012 -->
           <text x="8" y="185" font-size="12" font-weight="600" fill="#141619" id="vb4-lbl">Otros países F4 (Tabla A)</text>
           <rect x="8" y="191" width="320" height="14" rx="5" fill="#8A9099" opacity="0.5"/>
           <text x="336" y="202" font-size="11.5" font-weight="700" fill="#5A606A" class="num" id="vb4-val">22 oct 2012</text>
@@ -844,39 +557,33 @@
       </div>
     </section>
 
-    <!-- 5. Decision Map SVG #3 + Can Dad Get Papers Now + Dignity Act -->
+    <!-- 6. Decision Map SVG #3 + All Options + What If Dignity Passes -->
     <section class="card">
-      <div class="card-kicker" id="paths-kicker">Caminos reales e implicaciones</div>
-      <h2 class="section-title" id="paths-title">¿Puede arreglar papeles ahora? ¿Y qué pasa con la Dignity Act?</h2>
-      <p class="muted" id="paths-sub">Aquí comparamos la realidad actual de la ley 245(i) frente a la propuesta de la Dignity Act (H.R. 4393).</p>
+      <div class="card-kicker" id="paths-kicker">Opciones, implicaciones y escenarios</div>
+      <h2 class="section-title" id="paths-title">Qué opciones existen, qué implica cada una y qué pasa si aprobaran la Dignity Act</h2>
+      <p class="muted" id="paths-sub">Aquí ven todas las rutas posibles según lo que salga en la FOIA, sus requisitos y riesgos reales.</p>
 
       <div class="chart-wrap">
         <svg viewBox="0 0 440 242" role="img" aria-labelledby="svg-map-title">
           <title id="svg-map-title">Mapa de decisiones para arreglar papeles</title>
-          <!-- Top node -->
           <rect x="95" y="10" width="250" height="40" rx="10" fill="#1B4965"/>
           <text x="220" y="27" text-anchor="middle" font-size="12" font-weight="700" fill="#FFFFFF" id="dm-top1">1. Pedir FOIA gratis + revisar NVC</text>
           <text x="220" y="42" text-anchor="middle" font-size="10.5" fill="#DCE9F2" id="dm-top2">¿Qué decía la carta devuelta en abr 2009?</text>
-
-          <!-- Connectors -->
           <line x1="160" y1="50" x2="110" y2="74" stroke="#0D6E52" stroke-width="2"/>
           <line x1="280" y1="50" x2="330" y2="74" stroke="#1B4965" stroke-width="2"/>
 
-          <!-- Left Branch: Approved -->
           <rect x="10" y="74" width="200" height="84" rx="11" fill="#EBF5F1" stroke="#0D6E52" stroke-width="1.2"/>
           <text x="110" y="93" text-anchor="middle" font-size="11.5" font-weight="700" fill="#0D6E52" id="dm-l1">Si fue APROBADA</text>
           <text x="110" y="111" text-anchor="middle" font-size="10.5" fill="#141619" id="dm-l2">Recuperar / confirmar NVC o I-824</text>
           <text x="110" y="127" text-anchor="middle" font-size="10.5" fill="#141619" id="dm-l3">+ Probar presencia 21 dic 2000</text>
           <text x="110" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#0D6E52" id="dm-l4">→ Residencia aquí (245(i))</text>
 
-          <!-- Right Branch: Closed -->
           <rect x="230" y="74" width="200" height="84" rx="11" fill="#EEF4F8" stroke="#1B4965" stroke-width="1.2"/>
           <text x="330" y="93" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1B4965" id="dm-r1">Si fue CERRADA / NEGADA</text>
           <text x="330" y="111" text-anchor="middle" font-size="10.5" fill="#141619" id="dm-r2">Si era aprobable al presentarse</text>
           <text x="330" y="127" text-anchor="middle" font-size="10.5" fill="#141619" id="dm-r3">+ presencia 21 dic 2000:</text>
           <text x="330" y="145" text-anchor="middle" font-size="11" font-weight="700" fill="#1B4965" id="dm-r4">245(i) sobrevive p/ otra petición</text>
 
-          <!-- Bottom Dignity Act reality box -->
           <rect x="10" y="176" width="420" height="56" rx="11" fill="#FCEFED" stroke="#C44536" stroke-width="1.2" stroke-dasharray="5 3"/>
           <text x="220" y="196" text-anchor="middle" font-size="12" font-weight="700" fill="#C44536" id="dm-b1">DIGNITY ACT (H.R. 4393) · NO ES LEY (ESTANCADA EN CONGRESO)</text>
           <text x="220" y="213" text-anchor="middle" font-size="10.5" fill="#141619" id="dm-b2">No hay solicitudes hoy. Si pasara: permiso 7 años ($7,000), SIN residencia automática.</text>
@@ -887,26 +594,34 @@
       <div class="path-list">
         <div class="path-card best">
           <div class="path-top">
-            <span class="path-name" id="p1-title">Camino A · Petición actual + Ley 245(i)</span>
+            <span class="path-name" id="p1-title">Opción A · Petición actual + Ley 245(i)</span>
             <span class="path-tag tag-emerald" id="p1-tag">Mejor opción si sigue viva</span>
           </div>
-          <p class="path-body" id="p1-body">Por haberse presentado antes del 30 de abril de 2001, la Ley 245(i) permite pedir la residencia <strong>dentro de EE. UU.</strong> (Formas I-485 + Suplemento A + multa de $1,000) <strong>sin tener que salir del país</strong>, siempre que se cumplan dos pruebas: presencia física el <strong>21 de diciembre de 2000</strong> y no tener castigos permanentes de reingreso.</p>
+          <p class="path-body" id="p1-body">Por haberse presentado antes del 30 de abril de 2001, la Ley 245(i) permite pedir la residencia <strong>dentro de EE. UU.</strong> (Formas I-485 + Suplemento A + multa de $1,000) <strong>sin tener que salir del país</strong>. Requiere: (1) que la petición de 2000 siga aprobada/recuperable (I-824 o NVC), (2) comprobar presencia física el <strong>21 de diciembre de 2000</strong>, y (3) no tener castigos permanentes de reingreso.</p>
         </div>
 
         <div class="path-card backup">
           <div class="path-top">
-            <span class="path-name" id="p2-title">Camino B · Protección 245(i) heredada (Respaldo)</span>
+            <span class="path-name" id="p2-title">Opción B · Protección 245(i) heredada (Respaldo)</span>
             <span class="path-tag tag-slate" id="p2-tag">Si 2009 fue negada o cerrada</span>
           </div>
-          <p class="path-body" id="p2-body">Aunque la petición de 2000 se hubiera cerrado después por correo devuelto, el beneficio “abuelo” (<em>grandfathering</em>) de la 245(i) queda atado a la persona si la petición era válida al presentarse y estuvo aquí el 21 de dic de 2000. Eso podría usarse más adelante con otra petición calificable (por ejemplo, de un familiar ciudadano elegible).</p>
+          <p class="path-body" id="p2-body">Aunque la petición de 2000 se hubiera cerrado después por correo devuelto, el beneficio “abuelo” (<em>grandfathering</em>) de la 245(i) queda atado a Papá si la solicitud era válida y aprobable al presentarse en enero de 2000 y estuvo aquí el 21 de dic de 2000. Eso permite usar 245(i) más adelante con otra petición calificable (sin salir del país).</p>
+        </div>
+
+        <div class="path-card risk">
+          <div class="path-top">
+            <span class="path-name" id="p3-title">Opción C · Proceso Consular (Salir del país)</span>
+            <span class="path-tag tag-amber" id="p3-tag">Alto riesgo sin perdón</span>
+          </div>
+          <p class="path-body" id="p3-body">Si alguien no califica para 245(i) y sale a entrevista en el consulado tras acumular más de 1 año sin estatus, se activa automáticamente el <strong>castigo de 10 años fuera del país</strong>. El perdón provisional (<strong>I-601A</strong>) solo acepta demostrar sufrimiento extremo a un <strong>cónyuge o padre/madre ciudadano o residente</strong> — <strong>no acepta hermano/a ni hijo/a</strong>. Por eso nunca hay que salir sin evaluación previa de un abogado.</p>
         </div>
 
         <div class="path-card notlaw">
           <div class="path-top">
-            <span class="path-name" id="p3-title">Camino C · Dignity Act (H.R. 4393)</span>
-            <span class="path-tag tag-terracotta" id="p3-tag">No es ley hoy</span>
+            <span class="path-name" id="p4-title">Escenario D · ¿Qué pasa si aprobaran la Dignity Act (H.R. 4393)?</span>
+            <span class="path-tag tag-terracotta" id="p4-tag">No es ley hoy</span>
           </div>
-          <p class="path-body" id="p3-body">A diciembre de 2026 sigue detenida en comités del Congreso sin votación y expira al cierre de sesión si no se reintroduce. <strong>Nadie puede aplicar hoy.</strong> Incluso si llegara a aprobarse como está escrita:</p>
+          <p class="path-body" id="p4-body"><strong>Hoy (diciembre 2026):</strong> Sigue estancada en comités sin votación y expira al terminar este Congreso si no la vuelven a presentar. <strong>Nadie puede aplicar hoy.</strong><br /><br /><strong>Si aprobaran una ley igual en el próximo Congreso:</strong> daría un alivio temporal útil como red de seguridad (protección contra deportación + permiso de trabajo y viaje renovable cada 7 años), pero <strong>NO daría residencia ni ciudadanía automática</strong> como sí lo hace la 245(i). Además, su mecanismo para acelerar filas de 10+ años ($20,000 o limpieza al 2035) no aporta ventaja a Papá porque su fecha de enero 2000 ya está vigente.</p>
           <div class="spec-grid">
             <div class="spec-cell">
               <div class="spec-k" id="da-k1">Programa Dignity (7 años)</div>
@@ -914,22 +629,76 @@
             </div>
             <div class="spec-cell">
               <div class="spec-k" id="da-k2">¿Da Residencia o Ciudadanía?</div>
-              <div class="spec-v" id="da-v2">NO automáticamente (solo Dreamers)</div>
+              <div class="spec-v" id="da-v2">NO automática (solo Dreamers)</div>
             </div>
             <div class="spec-cell">
-              <div class="spec-k" id="da-k3">Requisito de presencia</div>
-              <div class="spec-v" id="da-v3">Antes del 31 dic 2020 + récord limpio</div>
+              <div class="spec-k" id="da-k3">Requisito si pasara</div>
+              <div class="spec-v" id="da-v3">En EE. UU. desde antes 31 dic 2020 + récord limpio</div>
             </div>
             <div class="spec-cell">
-              <div class="spec-k" id="da-k4">Alivio de atrasos ($20,000)</div>
-              <div class="spec-v" id="da-v4">Innecesario (ene 2000 ya vigente)</div>
+              <div class="spec-k" id="da-k4">Comparado con 245(i)</div>
+              <div class="spec-v" id="da-v4">245(i) sí da Green Card directa</div>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 6. 4 Questions & Critical Risk Warnings -->
+    <!-- 7. 5 Collaborative Action Plans We Can Do Together -->
+    <section class="card">
+      <div class="card-kicker" id="plans-kicker">Planes de acción juntos</div>
+      <h2 class="section-title" id="plans-title">5 planes concretos que podemos hacer paso a paso</h2>
+      <p class="muted" id="plans-sub">Pueden decirme por cuál empezar y yo preparo los mensajes, formularios guía y resúmenes con ustedes.</p>
+
+      <div class="check-list">
+        <div class="check-item">
+          <div class="check-num plan-num" aria-hidden="true">1</div>
+          <div>
+            <span class="plan-meta" id="pl1-m">Esta semana · $0</span>
+            <div class="check-title" id="pl1-t">Mensaje a Tía + las 4 preguntas en casa</div>
+            <div class="check-desc" id="pl1-d">Les redacto un mensaje corto y respetuoso para Tía preguntando si recibió cartas después de 2011 o del NVC, y guardamos en el expediente local la evidencia de diciembre de 2000 que encuentren en casa.</div>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <div class="check-num plan-num" aria-hidden="true">2</div>
+          <div>
+            <span class="plan-meta" id="pl2-m">Prioridad #1 · $0</span>
+            <div class="check-title" id="pl2-t">Pedir gratis el expediente oficial (USCIS FOIA)</div>
+            <div class="check-desc" id="pl2-d">Preparamos juntos la solicitud gratuita en línea (first.uscis.gov / G-639) para el caso I-130 (y nuevo número IOE si existe), más FOIA de frontera/corte si hiciera falta. Cuando llegue el PDF, lo reviso completo y actualizo esta página.</div>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <div class="check-num plan-num" aria-hidden="true">3</div>
+          <div>
+            <span class="plan-meta" id="pl3-m">En paralelo · $0</span>
+            <div class="check-title" id="pl3-t">Consulta al NVC y archivo del abogado de 2011</div>
+            <div class="check-desc" id="pl3-d">Preparamos una consulta pública al Centro Nacional de Visas (NVC) para saber si alguna vez recibieron el caso, y un guion corto para llamar/escribir al despacho de 2011 por si guardaron respuesta de USCIS.</div>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <div class="check-num plan-num" aria-hidden="true">4</div>
+          <div>
+            <span class="plan-meta" id="pl4-m">Al tener la FOIA</span>
+            <div class="check-title" id="pl4-t">Paquete listo + búsqueda de abogado AILA en Carolina del Sur</div>
+            <div class="check-desc" id="pl4-d">Armo un resumen profesional de 1 página con la cronología y documentos listos para no perder tiempo pagado en consulta, y buscamos abogados acreditados (AILA) y clínicas legales confiables en Greenville/SC.</div>
+          </div>
+        </div>
+
+        <div class="check-item">
+          <div class="check-num plan-num" aria-hidden="true">5</div>
+          <div>
+            <span class="plan-meta" id="pl5-m">Continuo · $0</span>
+            <div class="check-title" id="pl5-t">Monitoreo de Boletín, Congreso y esta guía viva</div>
+            <div class="check-desc" id="pl5-d">Cada vez que haya respuesta de Tía, avance de la FOIA o movimiento real de la Dignity Act u otra ley en el Congreso, actualizamos este mismo enlace para que toda la familia tenga un solo lugar claro.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. 4 Questions & Critical Risk Warnings -->
     <section class="card">
       <div class="card-kicker" id="chk-kicker">Lo que necesitamos confirmar en casa</div>
       <h2 class="section-title" id="chk-title">4 datos clave antes de hablar con abogado</h2>
@@ -964,19 +733,19 @@
           <div class="check-num" aria-hidden="true">4</div>
           <div>
             <div class="check-title" id="q4-t">¿Tía recibió cartas después de febrero 2011 o del NVC?</div>
-            <div class="check-desc" id="q4-d">Confirmar si conserva algún aviso posterior, si hubo contacto del Centro Nacional de Visas (NVC) y si está disponible para firmar autorizaciones de FOIA/caso.</div>
+            <div class="check-desc" id="q4-d">Confirmar si conserva algún aviso posterior, si hubo contacto del NVC y si está disponible para firmar autorizaciones de FOIA/caso.</div>
           </div>
         </div>
       </div>
 
       <div class="callout callout-terracotta" id="warn-callout">
         <strong>Advertencia muy importante — No aplicar a ciegas ni pagar a “notarios”:</strong><br />
-        1) Nadie debe salir del país para cita consular sin que un abogado revise todo: salir activa el castigo de 10 años, y el perdón provisional (I-601A) <strong>no acepta hermano/a ni hijo/a</strong>, solo cónyuge o padre/madre ciudadano o residente.<br />
+        1) Nadie debe salir del país para cita consular sin que un abogado revise todo (salir activa el castigo de 10 años y el perdón I-601A no acepta hermano/a ni hijo/a).<br />
         2) Desconfíen de cualquiera que cobre por “registrar en la Dignity Act”: <strong>no existe ningún trámite</strong> bajo esa propuesta hoy.
       </div>
     </section>
 
-    <!-- 7. Update Log + FAQ -->
+    <!-- 9. Update Log + FAQ -->
     <section class="card">
       <div class="card-kicker" id="log-kicker">Bitácora de avances</div>
       <h2 class="section-title" id="log-title">Registro de actualizaciones en este enlace</h2>
@@ -984,7 +753,7 @@
 
       <div class="log-row">
         <div class="log-date num" id="log1-d">9 dic 2026</div>
-        <div class="log-text" id="log1-t">Documentos organizados (2000–2011), estatus USCIS verificado en vivo (“Document Is Being Held For 180 Days” desde 28 abr 2009), Boletín F4 confirmado vigente (abr 2001) y Dignity Act confirmada estancada en Congreso.</div>
+        <div class="log-text" id="log1-t">Documentos organizados (2000–2011), estatus USCIS verificado en vivo (“Document Is Being Held For 180 Days” desde 28 abr 2009), Boletín F4 confirmado vigente (abr 2001), Dignity Act confirmada estancada en Congreso y sección confidencial cifrada activada.</div>
       </div>
     </section>
 
@@ -1043,17 +812,117 @@
       </div>
     </section>
 
-    <p class="footer-note" id="footer-note">Guía informativa privada familiar · No sustituye asesoría legal de un abogado licenciado (AILA) · Sin nombres completos, direcciones ni números confidenciales por seguridad.</p>
+    <p class="footer-note" id="footer-note">Guía informativa privada familiar · No sustituye asesoría legal de un abogado licenciado (AILA) · Los datos personales están cifrados localmente en su navegador.</p>
   </main>
 
   <script>
+    const VAULT_ENC = {"s":"g64DKaWtqKM5PH7fZbdL3Q==","iv":"q72FTL96GXkUBx3P","ct":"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"};
+    let currentLang = "es";
+    let decryptedVault = null;
+
+    function b64ToBytes(b64) {
+      const bin = atob(b64);
+      const bytes = new Uint8Array(bin.length);
+      for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      return bytes;
+    }
+
+    async function decryptVault(passphrase) {
+      const cleanKey = passphrase.trim().toUpperCase();
+      if (!cleanKey) throw new Error("empty");
+      const enc = new TextEncoder();
+      const baseKey = await crypto.subtle.importKey("raw", enc.encode(cleanKey), "PBKDF2", false, ["deriveKey"]);
+      const aesKey = await crypto.subtle.deriveKey(
+        { name: "PBKDF2", salt: b64ToBytes(VAULT_ENC.s), iterations: 250000, hash: "SHA-256" },
+        baseKey,
+        { name: "AES-GCM", length: 256 },
+        false,
+        ["decrypt"]
+      );
+      const plainBuf = await crypto.subtle.decrypt(
+        { name: "AES-GCM", iv: b64ToBytes(VAULT_ENC.iv) },
+        aesKey,
+        b64ToBytes(VAULT_ENC.ct)
+      );
+      return JSON.parse(new TextDecoder().decode(plainBuf));
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function copyText(btn, text) {
+      navigator.clipboard.writeText(text).then(() => {
+        const orig = btn.textContent;
+        btn.textContent = currentLang === "es" ? "Copiado ✓" : "Copied ✓";
+        setTimeout(() => { btn.textContent = orig; }, 1400);
+      });
+    }
+
+    function renderVault() {
+      if (!decryptedVault) return;
+      const data = decryptedVault[currentLang];
+      const box = document.getElementById("vault-unlocked-box");
+      const copyLbl = currentLang === "es" ? "Copiar" : "Copy";
+      let html = "";
+      for (const sec of data.sections) {
+        html += '<div class="vault-sec"><div class="vault-sec-title">' + escapeHtml(sec.title) + '</div><div class="vault-rows">';
+        for (const item of sec.items) {
+          html += '<div class="vault-row"><div class="vault-row-main">' +
+            '<div class="vault-k">' + escapeHtml(item.label) + '</div>' +
+            '<div class="vault-v num">' + escapeHtml(item.value) + '</div>' +
+            (item.sub ? '<div class="vault-sub">' + escapeHtml(item.sub) + '</div>' : '') +
+            '</div>' +
+            (item.copy ? '<button type="button" class="copy-btn" data-copy="' + escapeHtml(item.copy) + '" onclick="copyText(this, this.dataset.copy)">' + copyLbl + '</button>' : '') +
+            '</div>';
+        }
+        html += '</div>';
+        if (sec.links && sec.links.length) {
+          html += '<div class="vault-links">';
+          for (const lk of sec.links) {
+            html += '<a class="vault-link" href="' + escapeHtml(lk.url) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(lk.label) + ' ↗</a>';
+          }
+          html += '</div>';
+        }
+        html += '</div>';
+      }
+      box.innerHTML = html;
+      box.style.display = "block";
+      document.getElementById("vault-locked-box").style.display = "none";
+      const pill = document.getElementById("vault-pill");
+      pill.className = "pill pill-emerald";
+      document.getElementById("vault-pill-txt").textContent = currentLang === "es"
+        ? "Expediente desbloqueado ✓ (Cifrado AES-256)"
+        : "Record unlocked ✓ (AES-256 Encrypted)";
+    }
+
+    async function tryUnlock(key) {
+      try {
+        decryptedVault = await decryptVault(key);
+        sessionStorage.setItem("fam_vault_k", key.trim().toUpperCase());
+        renderVault();
+        document.getElementById("vault-err").style.display = "none";
+        return true;
+      } catch (e) {
+        return false;
+      }
+    }
+
+    async function unlockFromInput() {
+      const inp = document.getElementById("vault-key-input");
+      const ok = await tryUnlock(inp.value);
+      if (!ok) {
+        document.getElementById("vault-err").style.display = "block";
+      }
+    }
+
     const copy = {
       es: {
         title: "Caso Migratorio de Papá · Guía Familiar",
         "hdr-eyebrow": "Guía Familiar · Caso Migratorio de Papá",
         "hero-pill": "USCIS verificado en vivo · 9 dic 2026",
         "hero-title": "La espera del Boletín de Visas ya terminó — primero hay que pedir el expediente (FOIA)",
-        "hero-sub": "Ya revisamos los 5 documentos históricos y el estatus en vivo de USCIS (<span class=\"num\">SRC-00-***-50456</span>). La petición de enero del 2000 ya está vigente, pero USCIS muestra una carta devuelta en 2009. Esta página será nuestro punto único para ir viendo cada avance.",
+        "hero-sub": "Ya revisamos los 5 documentos históricos y el estatus en vivo de USCIS. La petición de enero del 2000 ya está vigente, pero USCIS muestra una carta devuelta en 2009. Esta página será nuestro punto único para ver avances, opciones, datos y planes.",
         "kpi1-lbl": "Fecha de prioridad",
         "kpi1-val": "7 ene 2000",
         "kpi1-sub": "Ya está vigente",
@@ -1063,6 +932,12 @@
         "kpi3-lbl": "Dignity Act",
         "kpi3-val": "No es ley",
         "kpi3-sub": "0 trámites hoy",
+        "vault-pill-locked": "Expediente protegido (Cifrado AES-256)",
+        "vault-title": "Números de caso, nombres, direcciones y correos",
+        "vault-sub": "Por privacidad, todos los nombres completos, números oficiales, direcciones actuales/anteriores y correos están cifrados. Al entrar desde el botón de su correo se desbloquean solos; también pueden ingresar la clave familiar abajo.",
+        "vault-key-ph": "Clave familiar (ej. XXXX-XXXX-XXXX-XXXX)",
+        "vault-unlock-btn": "Desbloquear",
+        "vault-err": "Clave incorrecta. Revisen el botón o clave en el correo.",
         "prog-kicker": "Dónde estamos y qué sigue",
         "prog-title": "Plan paso a paso (sin gastar de más)",
         "prog-pct": "2 de 4 listos",
@@ -1071,18 +946,18 @@
         "s1-desc": "Recibo I-797C de enero 2000, aviso de cambio de dirección de 2011, carta del abogado y forma G-28 ya están clasificados en la carpeta segura local.",
         "s2-date": "Listo · 9 de diciembre",
         "s2-title": "Estatus en vivo revisado en USCIS",
-        "s2-desc": "El portal oficial mostró el mensaje exacto del 28 de abril de 2009 (“Document Is Being Held For 180 Days”). Ya sabemos exactamente por qué no avanzó en 2011.",
-        "s3-date": "Próximo paso · Gratis",
+        "s2-desc": "El portal oficial mostró el mensaje exacto del 28 de abril de 2009 (“Document Is Being Held For 180 Days”). Ya sabemos por qué se detuvo en 2011.",
+        "s3-date": "Próximo paso · Gratis ($0)",
         "s3-title": "Preguntar a Tía + pedir copia completa a USCIS (FOIA)",
-        "s3-desc": "Antes de pagar o meter cualquier solicitud, confirmar si Tía recibió cartas después de 2011 (o del NVC) y pedir gratis el expediente oficial (FOIA) para ver qué decía esa carta de 2009.",
+        "s3-desc": "Antes de pagar o meter cualquier solicitud, confirmar si Tía recibió cartas después de 2011 (o del NVC) y pedir gratis el expediente oficial (FOIA) para ver qué decía la carta de 2009.",
         "s4-date": "Después de la FOIA",
         "s4-title": "Revisar las 4 preguntas clave con abogado AILA",
         "s4-desc": "Con el expediente en mano y confirmando presencia en EE. UU. el 21 de dic de 2000 y entradas/salidas, un abogado licenciado confirma si aplica ajuste bajo 245(i).",
         "uscis-kicker": "Resultado oficial de USCIS hoy",
         "uscis-title": "Qué pasó entre 2000, 2009 y 2011",
-        "uscis-sub": "Así se ve la línea de tiempo real de la petición familiar I-130 (categoría F4: hermano/a de ciudadano estadounidense).",
+        "uscis-sub": "Línea de tiempo real de la petición familiar I-130 (categoría F4: hermano/a de ciudadano estadounidense).",
         "quote-head": "Mensaje en vivo de USCIS · “Document Is Being Held For 180 Days”",
-        "quote-body": "El <strong>28 de abril de 2009</strong>, el correo devolvió un documento de la petición I-130 (<span class=\"num\">SRC-00-***-50456</span>) por dirección no entregable, dando hasta el <strong>25 de octubre de 2009</strong> antes de destruir el documento físico. Además, USCIS advierte que casos antiguos pueden tener un nuevo número <strong>IOE</strong> asignado internamente.",
+        "quote-body": "El <strong>28 de abril de 2009</strong>, el correo devolvió un documento de la petición I-130 por dirección no entregable, dando hasta el <strong>25 de octubre de 2009</strong> antes de destruir el documento físico. Además, USCIS advierte que casos antiguos pueden tener un nuevo número <strong>IOE</strong> asignado internamente.",
         "svg-tl-title": "Línea de tiempo del caso I-130 de 2000 a 2026",
         "tl1-y": "7 ENE 2000 · PRESENTADA EN TEXAS (SRC)",
         "tl1-t": "Recibo I-797C ($110). Fija fecha de prioridad y protege bajo 245(i).",
@@ -1095,7 +970,7 @@
         "uscis-callout": "<strong>No entren en pánico por la frase “destruir el documento”:</strong> Ese aviso automático significa que USCIS destruye el <em>papel físico devuelto</em> tras 180 días. Si esa carta de 2009 fue una <strong>aprobación</strong>, la aprobación no desaparece automáticamente (a veces pasa al NVC o se pide duplicado con la Forma I-824). Pero si fue un pedido de evidencia (RFE) sin respuesta, el caso pudo cerrarse. <strong>La FOIA gratuita nos dará la verdad exacta.</strong>",
         "vb-kicker": "Boletín de Visas · Diciembre 2026",
         "vb-title": "¿Falta esperar turno en la fila? No — ya pasó hace años",
-        "vb-sub": "En la categoría F4 (hermanos de ciudadanos), la fila avanza según la fecha de recibo original. Entre más antigua la fecha, más adelante está en la fila.",
+        "vb-sub": "En la categoría F4 (hermanos de ciudadanos), la fila avanza según la fecha de recibo original. Entre más antigua la fecha, más adelante está.",
         "svg-vb-title": "Comparativa Boletín de Visas diciembre 2026 categoría F4",
         "vb-hdr": "FECHAS DE CORTE F4 (DICIEMBRE 2026) VS. PAPÁ",
         "vb1-lbl": "Fecha de Papá (Ya vigente)",
@@ -1107,9 +982,9 @@
         "vb4-lbl": "Otros países F4 (Tabla A)",
         "vb4-val": "22 oct 2012",
         "vb-callout": "<strong>Qué significa esto:</strong> Para México, USCIS y el Departamento de Estado ya van en <strong>abril de 2001</strong>. Como la petición de Papá es del <strong>7 de enero de 2000</strong>, su turno en la fila lleva más de 15 meses rebasado. El obstáculo <strong>no es la fila</strong>, sino saber en qué quedó el expediente en 2009 y verificar la 245(i).",
-        "paths-kicker": "Caminos reales e implicaciones",
-        "paths-title": "¿Puede arreglar papeles ahora? ¿Y qué pasa con la Dignity Act?",
-        "paths-sub": "Aquí comparamos la realidad actual de la ley 245(i) frente a la propuesta de la Dignity Act (H.R. 4393).",
+        "paths-kicker": "Opciones, implicaciones y escenarios",
+        "paths-title": "Qué opciones existen, qué implica cada una y qué pasa si aprobaran la Dignity Act",
+        "paths-sub": "Aquí ven todas las rutas posibles según lo que salga en la FOIA, sus requisitos y riesgos reales.",
         "svg-map-title": "Mapa de decisiones para arreglar papeles",
         "dm-top1": "1. Pedir FOIA gratis + revisar NVC",
         "dm-top2": "¿Qué decía la carta devuelta en abr 2009?",
@@ -1124,23 +999,44 @@
         "dm-b1": "DIGNITY ACT (H.R. 4393) · NO ES LEY (ESTANCADA EN CONGRESO)",
         "dm-b2": "No hay solicitudes hoy. Si pasara: permiso 7 años ($7,000), SIN residencia automática.",
         "dm-b3": "Su alivio de espera ($20,000) no hace falta porque ene 2000 ya está vigente.",
-        "p1-title": "Camino A · Petición actual + Ley 245(i)",
+        "p1-title": "Opción A · Petición actual + Ley 245(i)",
         "p1-tag": "Mejor opción si sigue viva",
-        "p1-body": "Por haberse presentado antes del 30 de abril de 2001, la Ley 245(i) permite pedir la residencia <strong>dentro de EE. UU.</strong> (Formas I-485 + Suplemento A + multa de $1,000) <strong>sin tener que salir del país</strong>, siempre que se cumplan dos pruebas: presencia física el <strong>21 de diciembre de 2000</strong> y no tener castigos permanentes de reingreso.",
-        "p2-title": "Camino B · Protección 245(i) heredada (Respaldo)",
+        "p1-body": "Por haberse presentado antes del 30 de abril de 2001, la Ley 245(i) permite pedir la residencia <strong>dentro de EE. UU.</strong> (Formas I-485 + Suplemento A + multa de $1,000) <strong>sin tener que salir del país</strong>. Requiere: (1) que la petición de 2000 siga aprobada/recuperable (I-824 o NVC), (2) comprobar presencia física el <strong>21 de diciembre de 2000</strong>, y (3) no tener castigos permanentes de reingreso.",
+        "p2-title": "Opción B · Protección 245(i) heredada (Respaldo)",
         "p2-tag": "Si 2009 fue negada o cerrada",
-        "p2-body": "Aunque la petición de 2000 se hubiera cerrado después por correo devuelto, el beneficio “abuelo” (<em>grandfathering</em>) de la 245(i) queda atado a la persona si la petición era válida al presentarse y estuvo aquí el 21 de dic de 2000. Eso podría usarse más adelante con otra petición calificable (por ejemplo, de un familiar ciudadano elegible).",
-        "p3-title": "Camino C · Dignity Act (H.R. 4393)",
-        "p3-tag": "No es ley hoy",
-        "p3-body": "A diciembre de 2026 sigue detenida en comités del Congreso sin votación y expira al cierre de sesión si no se reintroduce. <strong>Nadie puede aplicar hoy.</strong> Incluso si llegara a aprobarse como está escrita:",
+        "p2-body": "Aunque la petición de 2000 se hubiera cerrado después por correo devuelto, el beneficio “abuelo” (<em>grandfathering</em>) de la 245(i) queda atado a Papá si la solicitud era válida y aprobable al presentarse en enero de 2000 y estuvo aquí el 21 de dic de 2000. Eso permite usar 245(i) más adelante con otra petición calificable (sin salir del país).",
+        "p3-title": "Opción C · Proceso Consular (Salir del país)",
+        "p3-tag": "Alto riesgo sin perdón",
+        "p3-body": "Si alguien no califica para 245(i) y sale a entrevista en el consulado tras acumular más de 1 año sin estatus, se activa automáticamente el <strong>castigo de 10 años fuera del país</strong>. El perdón provisional (<strong>I-601A</strong>) solo acepta demostrar sufrimiento extremo a un <strong>cónyuge o padre/madre ciudadano o residente</strong> — <strong>no acepta hermano/a ni hijo/a</strong>. Por eso nunca hay que salir sin evaluación previa de un abogado.",
+        "p4-title": "Escenario D · ¿Qué pasa si aprobaran la Dignity Act (H.R. 4393)?",
+        "p4-tag": "No es ley hoy",
+        "p4-body": "<strong>Hoy (diciembre 2026):</strong> Sigue estancada en comités sin votación y expira al terminar este Congreso si no la vuelven a presentar. <strong>Nadie puede aplicar hoy.</strong><br /><br /><strong>Si aprobaran una ley igual en el próximo Congreso:</strong> daría un alivio temporal útil como red de seguridad (protección contra deportación + permiso de trabajo y viaje renovable cada 7 años), pero <strong>NO daría residencia ni ciudadanía automática</strong> como sí lo hace la 245(i). Además, su mecanismo para acelerar filas de 10+ años ($20,000 o limpieza al 2035) no aporta ventaja a Papá porque su fecha de enero 2000 ya está vigente.",
         "da-k1": "Programa Dignity (7 años)",
         "da-v1": "Permiso trabajo/viaje · $7,000",
         "da-k2": "¿Da Residencia o Ciudadanía?",
-        "da-v2": "NO automáticamente (solo Dreamers)",
-        "da-k3": "Requisito de presencia",
-        "da-v3": "Antes del 31 dic 2020 + récord limpio",
-        "da-k4": "Alivio de atrasos ($20,000)",
-        "da-v4": "Innecesario (ene 2000 ya vigente)",
+        "da-v2": "NO automática (solo Dreamers)",
+        "da-k3": "Requisito si pasara",
+        "da-v3": "En EE. UU. desde antes 31 dic 2020 + récord limpio",
+        "da-k4": "Comparado con 245(i)",
+        "da-v4": "245(i) sí da Green Card directa",
+        "plans-kicker": "Planes de acción juntos",
+        "plans-title": "5 planes concretos que podemos hacer paso a paso",
+        "plans-sub": "Pueden decirme por cuál empezar y yo preparo los mensajes, formularios guía y resúmenes con ustedes.",
+        "pl1-m": "Esta semana · $0",
+        "pl1-t": "Mensaje a Tía + las 4 preguntas en casa",
+        "pl1-d": "Les redacto un mensaje corto y respetuoso para Tía preguntando si recibió cartas después de 2011 o del NVC, y guardamos en el expediente local la evidencia de diciembre de 2000 que encuentren en casa.",
+        "pl2-m": "Prioridad #1 · $0",
+        "pl2-t": "Pedir gratis el expediente oficial (USCIS FOIA)",
+        "pl2-d": "Preparamos juntos la solicitud gratuita en línea (first.uscis.gov / G-639) para el caso I-130 (y nuevo número IOE si existe), más FOIA de frontera/corte si hiciera falta. Cuando llegue el PDF, lo reviso completo y actualizo esta página.",
+        "pl3-m": "En paralelo · $0",
+        "pl3-t": "Consulta al NVC y archivo del abogado de 2011",
+        "pl3-d": "Preparamos una consulta pública al Centro Nacional de Visas (NVC) para saber si alguna vez recibieron el caso, y un guion corto para llamar/escribir al despacho de 2011 por si guardaron respuesta de USCIS.",
+        "pl4-m": "Al tener la FOIA",
+        "pl4-t": "Paquete listo + búsqueda de abogado AILA en Carolina del Sur",
+        "pl4-d": "Armo un resumen profesional de 1 página con la cronología y documentos listos para no perder tiempo pagado en consulta, y buscamos abogados acreditados (AILA) y clínicas legales confiables en Greenville/SC.",
+        "pl5-m": "Continuo · $0",
+        "pl5-t": "Monitoreo de Boletín, Congreso y esta guía viva",
+        "pl5-d": "Cada vez que haya respuesta de Tía, avance de la FOIA o movimiento real de la Dignity Act u otra ley en el Congreso, actualizamos este mismo enlace para que toda la familia tenga un solo lugar claro.",
         "chk-kicker": "Lo que necesitamos confirmar en casa",
         "chk-title": "4 datos clave antes de hablar con abogado",
         "chk-sub": "Responder estas 4 preguntas con calma evita errores caros o riesgos migratorios.",
@@ -1151,13 +1047,13 @@
         "q3-t": "¿Tuvo detenciones en frontera, corte o antecedentes?",
         "q3-d": "Si hubo algún encuentro en frontera o corte, además de la FOIA de USCIS conviene pedir copia a CBP y corte (EOIR) antes de presentar cualquier forma.",
         "q4-t": "¿Tía recibió cartas después de febrero 2011 o del NVC?",
-        "q4-d": "Confirmar si conserva algún aviso posterior, si hubo contacto del Centro Nacional de Visas (NVC) y si está disponible para firmar autorizaciones de FOIA/caso.",
-        "warn-callout": "<strong>Advertencia muy importante — No aplicar a ciegas ni pagar a “notarios”:</strong><br />1) Nadie debe salir del país para cita consular sin que un abogado revise todo: salir activa el castigo de 10 años, y el perdón provisional (I-601A) <strong>no acepta hermano/a ni hijo/a</strong>, solo cónyuge o padre/madre ciudadano o residente.<br />2) Desconfíen de cualquiera que cobre por “registrar en la Dignity Act”: <strong>no existe ningún trámite</strong> bajo esa propuesta hoy.",
+        "q4-d": "Confirmar si conserva algún aviso posterior, si hubo contacto del NVC y si está disponible para firmar autorizaciones de FOIA/caso.",
+        "warn-callout": "<strong>Advertencia muy importante — No aplicar a ciegas ni pagar a “notarios”:</strong><br />1) Nadie debe salir del país para cita consular sin que un abogado revise todo (salir activa el castigo de 10 años y el perdón I-601A no acepta hermano/a ni hijo/a).<br />2) Desconfíen de cualquiera que cobre por “registrar en la Dignity Act”: <strong>no existe ningún trámite</strong> bajo esa propuesta hoy.",
         "log-kicker": "Bitácora de avances",
         "log-title": "Registro de actualizaciones en este enlace",
         "log-sub": "Cuando hagamos la FOIA o recibamos respuesta nueva, la verán agregada aquí mismo.",
         "log1-d": "9 dic 2026",
-        "log1-t": "Documentos organizados (2000–2011), estatus USCIS verificado en vivo (“Document Is Being Held For 180 Days” desde 28 abr 2009), Boletín F4 confirmado vigente (abr 2001) y Dignity Act confirmada estancada en Congreso.",
+        "log1-t": "Documentos organizados (2000–2011), estatus USCIS verificado en vivo (“Document Is Being Held For 180 Days” desde 28 abr 2009), Boletín F4 confirmado vigente (abr 2001), Dignity Act confirmada estancada en Congreso y sección confidencial cifrada activada.",
         "faq-kicker": "Preguntas frecuentes",
         "faq-title": "Dudas rápidas para Mamá y Papá",
         "fq1-q": "¿Entonces Papá puede meter papeles de residencia hoy mismo?",
@@ -1172,14 +1068,14 @@
         "fq5-a": "$0 dólares. Se solicita en línea por el sistema oficial FIRST de USCIS con firma/autorización de la persona correspondiente (Tía para la I-130 completa y/o Papá para su propio récord).",
         "fq6-q": "¿Este enlace va a cambiar cuando tengamos noticias nuevas?",
         "fq6-a": "No. Guardamos este mismo enlace permanente para Mamá y Papá. Cada vez que hablemos con Tía, recibamos la FOIA o consultemos al abogado, actualizaremos la bitácora y los pasos aquí mismo.",
-        "footer-note": "Guía informativa privada familiar · No sustituye asesoría legal de un abogado licenciado (AILA) · Sin nombres completos, direcciones ni números confidenciales por seguridad."
+        "footer-note": "Guía informativa privada familiar · No sustituye asesoría legal de un abogado licenciado (AILA) · Los datos personales están cifrados localmente en su navegador."
       },
       en: {
         title: "Dad's Immigration Case · Family Guide",
         "hdr-eyebrow": "Family Guide · Dad's Immigration Case",
         "hero-pill": "Live USCIS check completed · Dec 9, 2026",
         "hero-title": "The Visa Bulletin wait is already over — our next step is pulling the free FOIA file",
-        "hero-sub": "We organized all 5 historical documents and checked live USCIS status (<span class=\"num\">SRC-00-***-50456</span>). The January 2000 petition date is already current, but USCIS's tracker is frozen on a 2009 returned letter. This permanent page will track every update in one place.",
+        "hero-sub": "We organized all 5 historical documents and checked live USCIS status. The January 2000 petition date is already current, but USCIS's tracker is frozen on a 2009 returned letter. This permanent page tracks updates, options, case details, and action plans in one place.",
         "kpi1-lbl": "Priority date",
         "kpi1-val": "Jan 7, 2000",
         "kpi1-sub": "Already current",
@@ -1189,6 +1085,12 @@
         "kpi3-lbl": "Dignity Act",
         "kpi3-val": "Not law",
         "kpi3-sub": "0 filings today",
+        "vault-pill-locked": "Protected record (AES-256 Encrypted)",
+        "vault-title": "Case numbers, full names, addresses & emails",
+        "vault-sub": "For privacy, all full names, official case numbers, current/old addresses, and emails are encrypted. Opening this page from your email button unlocks them automatically; you can also enter the family code below.",
+        "vault-key-ph": "Family code (e.g. XXXX-XXXX-XXXX-XXXX)",
+        "vault-unlock-btn": "Unlock",
+        "vault-err": "Incorrect code. Check the button or code in the email.",
         "prog-kicker": "Where we stand & what's next",
         "prog-title": "Step-by-step plan (without wasted fees)",
         "prog-pct": "2 of 4 done",
@@ -1206,9 +1108,9 @@
         "s4-desc": "With the FOIA packet in hand—plus confirming Dec 21, 2000 U.S. presence and entry/exit history—an attorney can verify eligibility for 245(i) adjustment inside the U.S.",
         "uscis-kicker": "Official live USCIS status today",
         "uscis-title": "What happened between 2000, 2009, and 2011",
-        "uscis-sub": "The real timeline of the F4 family I-130 petition (sibling of a U.S. citizen).",
+        "uscis-sub": "Real timeline of the F4 family I-130 petition (sibling of a U.S. citizen).",
         "quote-head": "Live USCIS status · “Document Is Being Held For 180 Days”",
-        "quote-body": "On <strong>April 28, 2009</strong>, the Post Office returned a notice for the Form I-130 (<span class=\"num\">SRC-00-***-50456</span>) as undeliverable, stating it would be held until <strong>October 25, 2009</strong> before being destroyed. USCIS also warns that older non-IOE I-130 cases may have been assigned a new internal <strong>IOE</strong> number.",
+        "quote-body": "On <strong>April 28, 2009</strong>, the Post Office returned a notice for the Form I-130 as undeliverable, stating it would be held until <strong>October 25, 2009</strong> before being destroyed. USCIS also warns that older non-IOE I-130 cases may have been assigned a new internal <strong>IOE</strong> number.",
         "svg-tl-title": "I-130 case timeline from 2000 to 2026",
         "tl1-y": "JAN 7, 2000 · FILED AT TEXAS (SRC)",
         "tl1-t": "I-797C receipt ($110). Locks priority date & 245(i) cutoff.",
@@ -1233,9 +1135,9 @@
         "vb4-lbl": "All Other Countries F4 (Chart A)",
         "vb4-val": "Oct 22, 2012",
         "vb-callout": "<strong>What this means:</strong> For Mexico F4, the Visa Bulletin is already at <strong>April 2001</strong>. Because Dad's petition is from <strong>January 7, 2000</strong>, his line wait ended more than 15 months ahead of cutoff. The bottleneck is <strong>not the Visa Bulletin</strong>—it is confirming the 2009 status and 245(i) eligibility.",
-        "paths-kicker": "Real options & implications",
-        "paths-title": "Can Dad get papers now? What about the Dignity Act?",
-        "paths-sub": "Here is how existing INA § 245(i) law compares against the proposed Dignity Act (H.R. 4393).",
+        "paths-kicker": "Options, implications & scenarios",
+        "paths-title": "What options exist, what each implies, and what if the Dignity Act passes",
+        "paths-sub": "All potential paths depending on what the FOIA shows, plus their requirements and real-world risks.",
         "svg-map-title": "Decision map for Dad's immigration options",
         "dm-top1": "1. Pull free FOIA + check NVC",
         "dm-top2": "What was the Apr 28, 2009 returned notice?",
@@ -1250,23 +1152,44 @@
         "dm-b1": "DIGNITY ACT (H.R. 4393) · NOT LAW (STALLED IN CONGRESS)",
         "dm-b2": "No applications exist today. If passed: 7-yr permit ($7,000), NO automatic Green Card.",
         "dm-b3": "Its backlog relief ($20,000) isn't needed—Jan 2000 is already current.",
-        "p1-title": "Path A · Existing I-130 + INA § 245(i)",
+        "p1-title": "Option A · Existing I-130 + INA § 245(i)",
         "p1-tag": "Best option if still alive",
-        "p1-body": "Because it was filed before April 30, 2001, INA § 245(i) lets eligible beneficiaries apply for a Green Card <strong>inside the U.S.</strong> (Form I-485 + Supplement A + $1,000 fee) <strong>without leaving the country</strong>—provided he proves physical presence on <strong>December 21, 2000</strong> and has no permanent re-entry bars.",
-        "p2-title": "Path B · 245(i) Grandfathering Carryover (Backup)",
+        "p1-body": "Because it was filed before April 30, 2001, INA § 245(i) lets eligible beneficiaries apply for a Green Card <strong>inside the U.S.</strong> (Form I-485 + Supplement A + $1,000 fee) <strong>without leaving the country</strong>. Requires: (1) confirming/recovering the 2000 approval (I-824 or NVC), (2) proving physical presence on <strong>December 21, 2000</strong>, and (3) no permanent re-entry bars.",
+        "p2-title": "Option B · 245(i) Grandfathering Carryover (Backup)",
         "p2-tag": "If 2009 closed/denied",
-        "p2-body": "Even if the 2000 petition later closed due to missed mail, 245(i) grandfathering attaches to the person if the petition was valid/approvable when filed and he was in the U.S. on Dec 21, 2000. That protection can carry over to another qualifying family petition later.",
-        "p3-title": "Path C · Dignity Act (H.R. 4393)",
-        "p3-tag": "Not law today",
-        "p3-body": "As of December 2026, H.R. 4393 remains stalled in House committees with no floor vote and expires at the end of Congress unless reintroduced. <strong>Nobody can apply today.</strong> Even if enacted as drafted:",
+        "p2-body": "Even if the 2000 petition later closed due to missed mail, 245(i) grandfathering attaches to Dad personally if the filing was valid and approvable when filed in Jan 2000 and he was in the U.S. on Dec 21, 2000. That protection can carry over to another qualifying family petition later (still inside the U.S.).",
+        "p3-title": "Option C · Consular Processing (Leaving the U.S.)",
+        "p3-tag": "High risk without waiver",
+        "p3-body": "If someone cannot use 245(i) and leaves for a consular interview abroad after 1+ year of unlawful presence, departing triggers an automatic <strong>10-year bar</strong>. The provisional waiver (<strong>I-601A</strong>) only accepts extreme hardship to a <strong>U.S. citizen/LPR spouse or parent</strong> — <strong>siblings and children do NOT qualify</strong>. Never depart without full attorney clearance.",
+        "p4-title": "Scenario D · What if the Dignity Act (H.R. 4393) passes?",
+        "p4-tag": "Not law today",
+        "p4-body": "<strong>Today (Dec 2026):</strong> Stalled in committee without a vote and expires at the end of Congress unless reintroduced. <strong>Nobody can apply today.</strong><br /><br /><strong>If a similar bill passes in a future Congress:</strong> It would offer useful temporary protection as a safety net (protection from removal + renewable 7-year work & travel permit), but <strong>NO automatic Green Card or citizenship</strong> like 245(i) gives. Its 10+ year backlog fast-track ($20,000 or 2035 clear) would not help Dad because Jan 2000 is already current.",
         "da-k1": "Dignity Program (7 yrs)",
         "da-v1": "Work & travel permit · $7,000",
         "da-k2": "Green Card / Citizenship?",
         "da-v2": "NO automatic path (Dreamers only)",
-        "da-k3": "Presence cutoff",
-        "da-v3": "Before Dec 31, 2020 + clean record",
-        "da-k4": "Backlog fast-track ($20,000)",
-        "da-v4": "Unnecessary (Jan 2000 already current)",
+        "da-k3": "Eligibility if enacted",
+        "da-v3": "In U.S. before Dec 31, 2020 + clean record",
+        "da-k4": "Compared to 245(i)",
+        "da-v4": "245(i) leads directly to Green Card",
+        "plans-kicker": "Action plans we can do together",
+        "plans-title": "5 concrete action plans step by step",
+        "plans-sub": "Pick whichever you want to start first and I can draft the messages, walkthroughs, and packets with you.",
+        "pl1-m": "This week · $0",
+        "pl1-t": "Check in with Aunt + gather the 4 family facts",
+        "pl1-d": "I can draft a warm, clear Spanish message for Aunt asking if she received any mail after 2011 or from NVC, and log whatever late-2000 U.S. presence proof Dad finds into our private local vault.",
+        "pl2-m": "Priority #1 · $0",
+        "pl2-t": "File the free official USCIS FOIA record request",
+        "pl2-d": "We walk through submitting the free online FOIA (first.uscis.gov / Form G-639) for the I-130 (and any internal IOE number), plus CBP/EOIR FOIAs if needed. Once the PDF arrives, I analyze every page and update this site.",
+        "pl3-m": "In parallel · $0",
+        "pl3-t": "NVC inquiry + check the 2011 law firm archive",
+        "pl3-d": "Draft a free NVC Public Inquiry to see if the Department of State ever received the file, plus a short call/email script for the 2011 law firm to check if they archived any USCIS reply.",
+        "pl4-m": "Once FOIA arrives",
+        "pl4-t": "Build 1-page Attorney Brief + vetted AILA SC search",
+        "pl4-d": "Compile a clean 1-page chronological brief and PDF packet from the vault so you don't waste paid consult minutes, and research vetted AILA immigration attorneys and legal clinics in Greenville/SC.",
+        "pl5-m": "Ongoing · $0",
+        "pl5-t": "Continuous monitoring & live updates on this hub",
+        "pl5-d": "Whenever Aunt replies, FOIA records arrive, or Congress moves on the Dignity Act or immigration bills, we update this exact same permanent link so the whole family has one clear source.",
         "chk-kicker": "What we need to verify at home",
         "chk-title": "4 key facts before consulting an attorney",
         "chk-sub": "Answering these 4 questions carefully prevents costly mistakes and legal risks.",
@@ -1277,13 +1200,13 @@
         "q3-t": "Any border stops, immigration court, or police records?",
         "q3-d": "If there were any prior border encounters or court history, we should also pull free CBP and EOIR court FOIAs before submitting any immigration application.",
         "q4-t": "Did Aunt receive any mail after Feb 2011 or from NVC?",
-        "q4-d": "Confirm if she has any later letters, any National Visa Center (NVC) case number, and whether she is available to sign FOIA / case authorizations.",
-        "warn-callout": "<strong>Critical safety warning — Never file blindly or pay “notarios”:</strong><br />1) Never leave the U.S. for a consular interview without full attorney clearance: departing triggers a 10-year bar, and the I-601A provisional waiver <strong>does not accept a sibling or child</strong>—only a U.S. citizen/LPR spouse or parent.<br />2) Watch out for scams charging to “register for the Dignity Act”: <strong>no program or application exists</strong> today.",
+        "q4-d": "Confirm if she has any later letters, any NVC case number, and whether she is available to sign FOIA / case authorizations.",
+        "warn-callout": "<strong>Critical safety warning — Never file blindly or pay “notarios”:</strong><br />1) Never leave the U.S. for a consular interview without full attorney clearance (departing triggers a 10-year bar, and the I-601A provisional waiver does not accept siblings or children).<br />2) Watch out for scams charging to “register for the Dignity Act”: <strong>no program or application exists</strong> today.",
         "log-kicker": "Update log",
         "log-title": "Ongoing updates on this permanent link",
         "log-sub": "Whenever we pull the FOIA or get a new update, we will add it right here.",
         "log1-d": "Dec 9, 2026",
-        "log1-t": "Historical papers organized (2000–2011), live USCIS status checked (“Document Is Being Held For 180 Days” from Apr 28, 2009), Dec 2026 F4 Visa Bulletin confirmed current (Apr 2001), and Dignity Act confirmed stalled in Congress.",
+        "log1-t": "Historical papers organized (2000–2011), live USCIS status checked (“Document Is Being Held For 180 Days” from Apr 28, 2009), Dec 2026 F4 Visa Bulletin confirmed current (Apr 2001), Dignity Act confirmed stalled in Congress, and encrypted private case section added.",
         "faq-kicker": "Frequently asked questions",
         "faq-title": "Quick answers for Mom and Dad",
         "fq1-q": "Can Dad submit Green Card paperwork right now?",
@@ -1298,13 +1221,14 @@
         "fq5-a": "$0. It is filed free online through USCIS's official FIRST portal with signed authorization from the petitioner (Aunt) and/or beneficiary (Dad).",
         "fq6-q": "Will this website link change when new updates happen?",
         "fq6-a": "No. We are keeping this exact permanent link for Mom and Dad. Each time we hear from Aunt, receive the FOIA, or meet with an attorney, we will update the log and steps right here.",
-        "footer-note": "Private family informational guide · Not legal advice from a licensed attorney (AILA) · Full names, addresses, and confidential numbers omitted for privacy."
+        "footer-note": "Private family informational guide · Not legal advice from a licensed attorney (AILA) · Personal details are decrypted locally in your browser."
       }
     };
 
-    const htmlIds = new Set(["hero-sub", "quote-body", "uscis-callout", "vb-callout", "p1-body", "p2-body", "p3-body", "warn-callout"]);
+    const htmlIds = new Set(["hero-sub", "quote-body", "uscis-callout", "vb-callout", "p1-body", "p2-body", "p3-body", "p4-body", "warn-callout"]);
 
     function setLang(lang) {
+      currentLang = lang;
       document.documentElement.lang = lang;
       document.title = copy[lang].title;
       document.getElementById("btn-es").setAttribute("aria-pressed", lang === "es" ? "true" : "false");
@@ -1319,6 +1243,12 @@
           el.textContent = text;
         }
       }
+      document.getElementById("vault-key-input").placeholder = copy[lang]["vault-key-ph"];
+      if (decryptedVault) {
+        renderVault();
+      } else {
+        document.getElementById("vault-pill-txt").textContent = copy[lang]["vault-pill-locked"];
+      }
     }
 
     function toggleFaq(btn) {
@@ -1327,6 +1257,19 @@
       const panel = btn.nextElementSibling;
       panel.classList.toggle("open", !expanded);
     }
+
+    (async function initVault() {
+      const hash = window.location.hash || "";
+      const match = hash.match(/[#&]k=([^&]+)/i);
+      const saved = sessionStorage.getItem("fam_vault_k");
+      const candidate = match ? decodeURIComponent(match[1]) : saved;
+      if (candidate) {
+        const ok = await tryUnlock(candidate);
+        if (ok && match) {
+          history.replaceState(null, "", window.location.pathname + window.location.search);
+        }
+      }
+    })();
   </script>
 </body>
 </html>
